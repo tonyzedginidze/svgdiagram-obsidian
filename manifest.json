@@ -1,9 +1,9 @@
 {
   "id": "svgdiagram",
   "name": "SVG Diagram",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "minAppVersion": "1.5.7",
-  "description": "Make diagrams with free local makers, or describe an idea for optional AI generation, and embed them in notes as SVG files.",
+  "description": "Browse 878 diagram templates, restyle an example with your title, style, font and accent, or describe an idea for optional AI, and embed it in notes as an SVG file.",
   "author": "Tony Zedginidze",
   "authorUrl": "https://svgdiagram.ai",
   "isDesktopOnly": false

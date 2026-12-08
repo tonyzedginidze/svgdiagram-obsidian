@@ -15,6 +15,7 @@ class DiagramModal extends Modal {
     this.modalEl.addClass('svgdiagram-modal');
     this.setTitle('SVG Diagram');
     this.vue = createApp(App, {
+      client: 'obsidian',
       target: this.target?.view ? `Embeds in ${this.target.file.basename}` : 'Saves an SVG file to your attachments folder',
       service: async (path, body) => service(await this.plugin.installationId(), path, body),
       insert: async diagram => {
